@@ -1,0 +1,290 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #ffffff;
+}
+
+.nombre {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0.75rem 0 0.25rem 0;
+    letter-spacing: -0.03em;
+}
+
+.sub-titulo {
+    font-size: 1.03rem;
+    font-weight: 500;
+    color: #475569;
+    margin: 0;
+}
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.nav-rail {
+    width: 200px;
+    background-color: #1e1e2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #a6adc8;
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+
+.nav-item .icon {
+    font-size: 32px;
+    margin-bottom: 2px;
+}
+
+
+.nav-item.is-active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+
+.content-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1e1e2e;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.perfil h1 {
+    margin: 0;
+}
+
+main {
+    flex: 1;
+    padding: 30px;
+}
+
+.secciones-contenido {
+    max-width: 1500px;
+    margin: 40px auto 0 auto;
+    background-color: #ffffffd3;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.37);
+}
+
+
+
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+.tab-content.active {
+    display: block;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gastersoftware {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    align-items: center;
+
+
+
+}
+
+.cchart {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+
+}
+
+.angular {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+}
+
+.hml5 {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+
+}
+
+.type {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+
+}
+
+.sql {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+}
+
+.css {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+}
+
+.js {
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+
+}
+
+.btn-3d-gs {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #04294d;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: sans-serif;
+    margin-bottom: 12px;
+}
+
+.btn-3d-gs:hover {
+    background-color: #04031d;
+}
+
+.btn-3d-gs:active {
+
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #01000e, 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 24px;
+
+    margin-top: 20px;
+}
+
+
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/*
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    align-items: center;
+
+}*/
+
+
+.card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 12px;
+    box-shadow: 0 4px 12px #01000e;
+
+}
+
+.card-body h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #1e293b;
+}
+
+.card-body p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1;
+    text-align: justify;
+}
+
+.tecnologias {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+
+}
+
+.tecnologias img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.webhv {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.powerbi {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    align-items: center;
+
+}

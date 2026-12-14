@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Resume HV</title>
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="nav-rail" aria-label="Navegación principal">
+            <nav class="nav-items">
+                <a href="#inicio" data-target="inicio" class="nav-item is-active" aria-current="page">
+                    <i class="bx bx-home-alt"></i>
+                    <span class="icon">&#x1F3E0;&#xFE0E;</span>
+                    <span class="label">Inicio</span>
+                </a>
+                <a href="#proyectos" class="nav-item" data-target="proyectos">
+                    <span class="icon">&#x1F4BB;&#xFE0E;</span>
+                    <span class="label">Proyectos</span>
+                </a>
+                <a href="#estudios" class="nav-item" data-target="estudios">
+                    <span class="icon">&#x1F393;&#xFE0E;</span>
+                    <span class="label">Estudios</span>
+                </a>
+                <a href="#experiencia" class="nav-item " data-target="ajustes">
+                    <span class="icon">&#x1F4CB;&#xFE0E;</span>
+                    <span class="label">Experiencia Laboral</span>
+                </a>
+                <a href="#habilidades" class="nav-item " data-target="Habilidades">
+                    <span class="icon">&#x1F4AA;&#xFE0E;</span>
+                    <span class="label">Habilidades</span>
+                </a>
+                <a href="#contacto" data-target="contacto" class="nav-item">
+                    <span class="icon">&#x1F4DE;&#xFE0E;</span>
+                    <span class="label">Contacto</span>
+                </a>
+            </nav>
+        </aside>
+        <main>
+            <div class="perfil">
+
+                <img src="./Images/profile.jpg" alt="foto de perfil" class="avatar">
+                <h1 class="nombre">David Barrera</h1>
+                <p class="sub-titulo">INGENIERO DE SISTEMAS JUNIOR</p>
+            </div>
+            <div class="secciones-contenido">
+
+                <section id="inicio" class="tab-content active">
+
+                    <p>Soy Ingeniero de Sistemas con formación en desarrollo de software y una sólida experiencia
+                        en entornos digitales, financieros y de comercio electrónico. A lo largo de mi trayectoria he
+                        desarrollado un enfoque riguroso hacia el análisis de datos, la detección de anomalías, el
+                        control de calidad y la resolución de incidencias complejas. Hoy integro esa mentalidad
+                        analítica y de mejora continua con la programación para construir aplicaciones web seguras,
+                        funcionales y centradas en la experiencia del usuario.</p>
+                </section>
+                <section id="proyectos" class="tab-content">
+
+                    <div class="proyectos-grid">
+                        <article class="proyecto-card">
+
+                            <div class="card-body">
+                                <img src="./Images/gastersoftware.jpeg" alt="Gaster Software" class="gastersoftware">
+                                <h3>Proyecto SENA ( Gaster Software)</h3>
+                                <p>Aplicación web Full Stack para la gestión integral de restaurantes,
+                                    conectando una interfaz dinámica con persistencia de datos relacional para pedidos y
+                                    mesas</p>
+
+                                <div class="card-tags">
+                                    <span><img src="./Images/c++.png" class="cchart"></span>
+                                    <span><img src="./Images/angular.png" class="angular"></span>
+                                    <span><img src="./Images/htnml5.png" class="hml5"></span>
+                                    <span><img src="./Images/typescrip.webp" class="type"></span>
+                                    <span><img src="./Images/sql.png" class="sql"></span>
+                                </div>
+
+                                <div class="card-actions">
+                                    <a href="https://github.com/danchoss2/gsweb" class="btn-3d-gs"
+                                        target="_blank">Código</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="proyecto-card">
+
+                            <div class="card-body">
+                                <img src="./Images/image_fe3c6245.jpg" alt="webhv" class="webhv">
+                                <h3>Brochure Web Profesional</h3>
+                                <p>Sitio web interactivo diseñado desde cero para presentar mi perfil como ingeniero,
+                                    mis competencias clave y mi portafolio de desarrollo con una interfaz limpia y
+                                    navegación por pestañas.</p>
+
+                                <div class="card-tags">
+                                    <span><img src="./Images/htnml5.png" class="hml5"></span>
+                                    <span><img src="./Images/js.png" class="js"></span>
+                                    <span><img src="./Images/css.png" class="css"></span>
+                                </div>
+
+                                <div class="card-actions">
+                                    <a href="https://github.com/danchoss2/gsweb" class="btn-3d-gs"
+                                        target="_blank">Código</a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="proyecto-card">
+
+                            <div class="card-body">
+                                <img src="./Images/boi.jpg" alt="powerbi" class="powerbi">
+                                <h3>Dashboard power BI</h3>
+                                <p>Solución de inteligencia de negocios desarrollada en el marco del Diplomado en
+                                    Análisis y Big Data para monitorear el desempeño comercial, la distribución
+                                    geográfica y la evolución de ingresos.
+                                    • Transformación y limpieza (ETL): Estandarización de fuentes de datos mediante
+                                    Power Query para garantizar la integridad de categorías, clientes y registros
+                                    transaccionales.
+                                    • Análisis y métricas: Creación de medidas dinámicas en DAX para evaluar el ticket
+                                    promedio, ventas totales por categoría y participación de productos clave.
+                                    • Visualización estratégica: Diseño de interfaz en modo oscuro (dark mode) enfocada
+                                    en facilitar la lectura rápida de tendencias mensuales, concentración de clientes
+                                    por país (Colombia, Chile y Perú) y rendimiento del portafolio de productos.
+                                </p>
+
+
+                            </div>
+                        </article>
+                    </div>
+                </section>
+                <section id="contacto" class="tab-content">
+                    <h2>Contacto</h2>
+                    <p>Correo: danchos2@gmail.com</p>
+                    <p>LinkedIn:www.linkedin.com/in/dabarrera8 / GitHub: Danchoss2</p>
+                </section>
+                <!--
+                <section id="ajustes" class="tab-content">
+                    <h2>Resume / Hoja de Vida</h2>
+                    <p><strong>Educación:</strong> Ingeniería de Sistemas</p>
+                    <p><strong>Habilidades:</strong> Desarrollo Web, Soporte Técnico, Redes...</p>
+                    </section>*-->
+
+            </div>
+        </main>
+    </div>
+    <script src="./js.js"></script>
+</body>
+
+</html>
